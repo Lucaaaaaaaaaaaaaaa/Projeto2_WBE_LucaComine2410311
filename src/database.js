@@ -1,7 +1,8 @@
-// src/config/database.js
+// src/database.js
 import { MongoClient } from 'mongodb';
+import { logError } from './logger.js';
 
-const uri = "mongodb://127.0.0.1:27017"; // URI de conexão local
+const uri = "mongodb://127.0.0.1:27017";
 const client = new MongoClient(uri);
 
 let db;
@@ -16,6 +17,7 @@ async function connectDB() {
         return db;
     } catch (error) {
         console.error("Não foi possível conectar ao MongoDB.", error);
+        await logError(error);
         throw error;
     }
 }

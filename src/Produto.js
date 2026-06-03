@@ -6,7 +6,7 @@ class Produto extends BaseModel {
 
     // Construtor
     constructor({ nome, preco, descricao, estoque, categoria }) {
-        super('produtos'); // Passa o nome da coleção para a classe pai
+        super('produtos');
 
         if (!nome || !preco) {
             throw new Error("Campos 'nome' e 'preco' são obrigatórios.");

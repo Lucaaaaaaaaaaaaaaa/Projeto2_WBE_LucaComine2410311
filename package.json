@@ -1,5 +1,5 @@
 {
-  "name": "projeto1_wbe_lucacomine2410311",
+  "name": "projeto2_wbe_lucacomine2410311",
   "version": "1.0.0",
   "description": "Projeto 1 da disciplina de desenvolvimento web back end na UTFPR pelo autor Luca Comine do RA 2410311",
   "homepage": "https://github.com/Lucaaaaaaaaaaaaaaa/Projeto1_WBE_LucaComine2410311#readme",
@@ -19,6 +19,8 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "express": "^4.22.2",
+    "express-session": "^1.18.0",
     "mongodb": "^7.2.0"
   }
 }
